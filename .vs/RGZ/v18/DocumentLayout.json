@@ -1,0 +1,319 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|solutionrelative:wpf\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\wpf\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|solutionrelative:wpf\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\wpf\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|solutionrelative:wpf\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\wpf\\views\\dictionaryselectionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|solutionrelative:wpf\\views\\dictionaryselectionwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\wpf\\views\\dictionaryselectionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|solutionrelative:wpf\\views\\dictionaryselectionwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\wpf\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|solutionrelative:wpf\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\wpf\\viewmodels\\dictionaryselectionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|solutionrelative:wpf\\viewmodels\\dictionaryselectionviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\wpf\\models\\termitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|solutionrelative:wpf\\models\\termitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\hashtabledictionary\\hashtabledictionaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|solutionrelative:hashtabledictionary\\hashtabledictionaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\hashtabledictionary\\undoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|solutionrelative:hashtabledictionary\\undoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\hashtabledictionary\\serializabledictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|solutionrelative:hashtabledictionary\\serializabledictionary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\hashtabledictionary\\jsonstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|solutionrelative:hashtabledictionary\\jsonstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\hashtabledictionary\\iundoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|solutionrelative:hashtabledictionary\\iundoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\hashtabledictionary\\istorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|solutionrelative:hashtabledictionary\\istorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\hashtabledictionary\\idictionaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|solutionrelative:hashtabledictionary\\idictionaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\hashtabledictionary\\dictionaryentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|solutionrelative:hashtabledictionary\\dictionaryentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\hashtabledictionary\\hashtabledictionary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}|HashTableDictionary\\HashTableDictionary.csproj|solutionrelative:hashtabledictionary\\hashtabledictionary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\App.xaml.cs",
+              "RelativeDocumentMoniker": "WPF\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\App.xaml.cs",
+              "RelativeToolTip": "WPF\\App.xaml.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAYwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:51:16.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WPF\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WPF\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:50:57.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DictionarySelectionWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\Views\\DictionarySelectionWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WPF\\Views\\DictionarySelectionWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\Views\\DictionarySelectionWindow.xaml.cs",
+              "RelativeToolTip": "WPF\\Views\\DictionarySelectionWindow.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA1wCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:50:09.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DictionarySelectionWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\Views\\DictionarySelectionWindow.xaml",
+              "RelativeDocumentMoniker": "WPF\\Views\\DictionarySelectionWindow.xaml",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\Views\\DictionarySelectionWindow.xaml",
+              "RelativeToolTip": "WPF\\Views\\DictionarySelectionWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-28T10:49:50.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "WPF\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "WPF\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAPoAAAAAAAAAAAAAAOYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:42:05.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WPF\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "WPF\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-28T10:04:38.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DictionarySelectionViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\ViewModels\\DictionarySelectionViewModel.cs",
+              "RelativeDocumentMoniker": "WPF\\ViewModels\\DictionarySelectionViewModel.cs",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\ViewModels\\DictionarySelectionViewModel.cs",
+              "RelativeToolTip": "WPF\\ViewModels\\DictionarySelectionViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:36:35.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TermItem.cs",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\Models\\TermItem.cs",
+              "RelativeDocumentMoniker": "WPF\\Models\\TermItem.cs",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\Models\\TermItem.cs",
+              "RelativeToolTip": "WPF\\Models\\TermItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:35:51.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UndoService.cs",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\UndoService.cs",
+              "RelativeDocumentMoniker": "HashTableDictionary\\UndoService.cs",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\UndoService.cs",
+              "RelativeToolTip": "HashTableDictionary\\UndoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:34:17.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SerializableDictionary.cs",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\SerializableDictionary.cs",
+              "RelativeDocumentMoniker": "HashTableDictionary\\SerializableDictionary.cs",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\SerializableDictionary.cs",
+              "RelativeToolTip": "HashTableDictionary\\SerializableDictionary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:32:41.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HashTableDictionaryService.cs",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\HashTableDictionaryService.cs",
+              "RelativeDocumentMoniker": "HashTableDictionary\\HashTableDictionaryService.cs",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\HashTableDictionaryService.cs",
+              "RelativeToolTip": "HashTableDictionary\\HashTableDictionaryService.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAADwv1AAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:25:18.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "JsonStorageService.cs",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\JsonStorageService.cs",
+              "RelativeDocumentMoniker": "HashTableDictionary\\JsonStorageService.cs",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\JsonStorageService.cs",
+              "RelativeToolTip": "HashTableDictionary\\JsonStorageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:30:53.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IUndoService.cs",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\IUndoService.cs",
+              "RelativeDocumentMoniker": "HashTableDictionary\\IUndoService.cs",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\IUndoService.cs",
+              "RelativeToolTip": "HashTableDictionary\\IUndoService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:30:25.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IStorageService.cs",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\IStorageService.cs",
+              "RelativeDocumentMoniker": "HashTableDictionary\\IStorageService.cs",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\IStorageService.cs",
+              "RelativeToolTip": "HashTableDictionary\\IStorageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:29:39.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IDictionaryService.cs",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\IDictionaryService.cs",
+              "RelativeDocumentMoniker": "HashTableDictionary\\IDictionaryService.cs",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\IDictionaryService.cs",
+              "RelativeToolTip": "HashTableDictionary\\IDictionaryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:27:56.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DictionaryEntry.cs",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\DictionaryEntry.cs",
+              "RelativeDocumentMoniker": "HashTableDictionary\\DictionaryEntry.cs",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\DictionaryEntry.cs",
+              "RelativeToolTip": "HashTableDictionary\\DictionaryEntry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:23:49.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HashTableDictionary",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\HashTableDictionary.csproj",
+              "RelativeDocumentMoniker": "HashTableDictionary\\HashTableDictionary.csproj",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\HashTableDictionary\\HashTableDictionary.csproj",
+              "RelativeToolTip": "HashTableDictionary\\HashTableDictionary.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-28T10:23:45.647Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

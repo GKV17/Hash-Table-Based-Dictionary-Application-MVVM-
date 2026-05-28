@@ -1,0 +1,48 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|c:\\users\\gaba kossi vivien\\documents\\rgz_mvvm_updated (1)\\rgz_mvvm_refactored\\wpf\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B2C3D4E5-F6A7-8901-BCDE-F12345678901}|WPF\\WPF.csproj|solutionrelative:wpf\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WPF\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\GABA Kossi Vivien\\Documents\\RGZ_MVVM_Updated (1)\\RGZ_MVVM_Refactored\\WPF\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "WPF\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-28T10:04:38.804Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

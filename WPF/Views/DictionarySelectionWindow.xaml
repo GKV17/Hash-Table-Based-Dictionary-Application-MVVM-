@@ -1,0 +1,184 @@
+<!-- DictionarySelectionWindow.xaml
+     Описание: Первое окно — выбор, добавление и удаление словарей.
+               Классический стиль Windows 9x/2000 (3D bevel). -->
+<Window x:Class="WPF.Views.DictionarySelectionWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Менеджер словарей"
+        Height="470" Width="440"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen"
+        Background="#C0C0C0"
+        FontFamily="Tahoma, Arial"
+        FontSize="12">
+
+    <Window.Resources>
+        <SolidColorBrush x:Key="BevelLight" Color="#FFFFFF"/>
+        <SolidColorBrush x:Key="BevelDark"  Color="#808080"/>
+        <SolidColorBrush x:Key="BevelDeep"  Color="#404040"/>
+        <SolidColorBrush x:Key="WindowGray" Color="#C0C0C0"/>
+        <SolidColorBrush x:Key="FieldWhite" Color="#FFFFFF"/>
+        <SolidColorBrush x:Key="SelectBlue" Color="#000080"/>
+        <SolidColorBrush x:Key="SelectText" Color="#FFFFFF"/>
+        <SolidColorBrush x:Key="TextBlack"  Color="#000000"/>
+        <SolidColorBrush x:Key="TitleBar"   Color="#000080"/>
+
+        <Style TargetType="TextBox">
+            <Setter Property="Background"      Value="{StaticResource FieldWhite}"/>
+            <Setter Property="Foreground"      Value="{StaticResource TextBlack}"/>
+            <Setter Property="BorderBrush"     Value="{StaticResource BevelDark}"/>
+            <Setter Property="BorderThickness" Value="2,2,1,1"/>
+            <Setter Property="Padding"         Value="4,3"/>
+            <Setter Property="FontFamily"      Value="Tahoma, Arial"/>
+            <Setter Property="FontSize"        Value="12"/>
+        </Style>
+
+        <Style TargetType="ListBox">
+            <Setter Property="Background"      Value="{StaticResource FieldWhite}"/>
+            <Setter Property="Foreground"      Value="{StaticResource TextBlack}"/>
+            <Setter Property="BorderBrush"     Value="{StaticResource BevelDark}"/>
+            <Setter Property="BorderThickness" Value="2,2,1,1"/>
+            <Setter Property="Padding"         Value="2"/>
+        </Style>
+
+        <Style TargetType="ListBoxItem">
+            <Setter Property="Padding" Value="6,5"/>
+            <Style.Triggers>
+                <Trigger Property="IsSelected" Value="True">
+                    <Setter Property="Background" Value="{StaticResource SelectBlue}"/>
+                    <Setter Property="Foreground" Value="{StaticResource SelectText}"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+        <!-- Classic 3D raised button -->
+        <Style TargetType="Button">
+            <Setter Property="Cursor"           Value="Arrow"/>
+            <Setter Property="Margin"           Value="4,3"/>
+            <Setter Property="FontFamily"       Value="Tahoma, Arial"/>
+            <Setter Property="FontSize"         Value="12"/>
+            <Setter Property="FontWeight"       Value="Bold"/>
+            <Setter Property="Foreground"       Value="{StaticResource TextBlack}"/>
+            <Setter Property="Background"       Value="{StaticResource WindowGray}"/>
+            <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Name="Outer" BorderThickness="1"
+                                BorderBrush="{StaticResource BevelDeep}">
+                            <Border Name="Inner" BorderThickness="2,2,1,1"
+                                    BorderBrush="{StaticResource BevelLight}"
+                                    Background="{TemplateBinding Background}"
+                                    Padding="6,4">
+                                <ContentPresenter HorizontalAlignment="Center"
+                                                  VerticalAlignment="Center"/>
+                            </Border>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="Inner" Property="BorderThickness" Value="1,1,2,2"/>
+                                <Setter TargetName="Inner" Property="BorderBrush"
+                                        Value="{StaticResource BevelDark}"/>
+                                <Setter TargetName="Inner" Property="Padding" Value="8,6,4,2"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="Inner" Property="Background" Value="#B0B0B0"/>
+                                <Setter Property="Foreground" Value="#707070"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <!-- Outer raised bevel -->
+    <Border BorderThickness="2,2,1,1" BorderBrush="{StaticResource BevelLight}" Margin="3">
+        <Border BorderThickness="1,1,2,2" BorderBrush="{StaticResource BevelDark}">
+
+            <StackPanel Margin="12">
+
+                <!-- Title bar -->
+                <Border Background="{StaticResource TitleBar}" Padding="8,6" Margin="0,0,0,12">
+                    <TextBlock Text="Менеджер словарей" Foreground="White"
+                               FontWeight="Bold" FontSize="13"/>
+                </Border>
+
+                <!-- Dictionary list label -->
+                <TextBlock Text="Доступные словари:" FontWeight="Bold"
+                           Foreground="{StaticResource TextBlack}" Margin="0,0,0,4"/>
+
+                <!-- Dictionary list -->
+                <ListBox ItemsSource="{Binding Dictionaries}"
+                         SelectedItem="{Binding SelectedDictionary}"
+                         DisplayMemberPath="DisplayName"
+                         Height="165"
+                         ScrollViewer.VerticalScrollBarVisibility="Auto"
+                         MouseDoubleClick="ListBox_MouseDoubleClick"/>
+
+                <!-- Separator -->
+                <Border Height="1" Margin="0,10,0,10"
+                        BorderThickness="0,1,0,0"
+                        BorderBrush="{StaticResource BevelDark}"/>
+
+                <!-- ADD new dictionary row -->
+                <TextBlock Text="Добавить новый словарь:" FontWeight="Bold"
+                           Foreground="{StaticResource TextBlack}" Margin="0,0,0,4"/>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBox Grid.Column="0"
+                             Text="{Binding NewDictionaryName, UpdateSourceTrigger=PropertyChanged}"
+                             Margin="0,0,6,0"/>
+
+                    <Button Grid.Column="1"
+                            Content="+ Добавить"
+                            Command="{Binding AddDictionaryCommand}"
+                            Width="100" Height="28"
+                            Background="#2E7D52"
+                            Foreground="White"/>
+                </Grid>
+
+                <!-- Separator -->
+                <Border Height="1" Margin="0,10,0,10"
+                        BorderThickness="0,1,0,0"
+                        BorderBrush="{StaticResource BevelDark}"/>
+
+                <!-- Status message -->
+                <Border Background="#FFFFF0"
+                        BorderBrush="{StaticResource BevelDark}"
+                        BorderThickness="2,2,1,1"
+                        Padding="6,4"
+                        Margin="0,0,0,10"
+                        MinHeight="24">
+                    <TextBlock Text="{Binding StatusMessage}"
+                               Foreground="#000080"
+                               FontSize="11"
+                               TextWrapping="Wrap"/>
+                </Border>
+
+                <!-- Bottom buttons: Open | Delete | Cancel -->
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                    <Button Content="Открыть"
+                            Command="{Binding OpenCommand}"
+                            Width="110" Height="32"
+                            IsDefault="True"/>
+                    <Button Content="X Удалить"
+                            Command="{Binding DeleteDictionaryCommand}"
+                            Width="110" Height="32"
+                            Background="#8B1A1A"
+                            Foreground="White"/>
+                    <Button Content="Отмена"
+                            Command="{Binding CancelCommand}"
+                            Width="110" Height="32"
+                            IsCancel="True"/>
+                </StackPanel>
+
+            </StackPanel>
+        </Border>
+    </Border>
+</Window>
